@@ -7,13 +7,13 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Lora:ital,wght@0,400..700;1,400..700&family=Oleo+Script+Swash+Caps:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <title>Meal Finder</title>
+    <title>Plate Map</title>
 </head>
 <body class="bg-pic">
     <header>
         <div class="header-title">
             <h1>Plate Map</h1>
-            <img src="plateLogo.png" alt="logo">
+            <img src="logo.png" alt="logo">
         </div>
         <p>Discover meals & explore recipes</p>
     </header>
@@ -25,14 +25,14 @@
 
             <input type="number" id="resultLimit" placeholder="Number of meals u want displayed" min="1">
 <!-- Button 1 -->
-            <button onclick="searchMeal()" class="btn-outline theme-accent">Seach</button>
+            <button onclick="searchMeal()" class="btn-outline theme-accent">Search</button>
         </div>
     </section>
 
     <!-- Main Section -->
     <main class="container">
         <section class="results-sec">
-            <h2>Your Meals are here!</h2>
+            <h2 id="sectionTitle">Your Meals will be served here</h2>
             <div id="displayArea"> </div>
 <!-- Button 2             -->
             <button onclick="showAllMeals()" class="btn-outline theme-info" id="showAllButton">
