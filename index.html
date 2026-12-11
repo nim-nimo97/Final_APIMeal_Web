@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Lora:ital,wght@0,400..700;1,400..700&family=Oleo+Script+Swash+Caps:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Meal Finder</title>
+</head>
+<body class="bg-pic">
+    <header>
+        <div class="header-title">
+            <h1>Plate Map</h1>
+            <img src="plateLogo.png" alt="logo">
+        </div>
+        <p>Discover meals & explore recipes</p>
+    </header>
+
+    <!-- Sticky search area -->
+    <section class="searchArea">
+        <div class="search-box">
+            <input type="text" id="searchBox" placeholder="Enter Meal Name (e.g. Chicken)">
+
+            <input type="number" id="resultLimit" placeholder="Number of meals u want displayed" min="1">
+<!-- Button 1 -->
+            <button onclick="searchMeal()" class="btn-outline theme-accent">Seach</button>
+        </div>
+    </section>
+
+    <!-- Main Section -->
+    <main class="container">
+        <section class="results-sec">
+            <h2>Your Meals are here!</h2>
+            <div id="displayArea"> </div>
+<!-- Button 2             -->
+            <button onclick="showAllMeals()" class="btn-outline theme-info" id="showAllButton">
+                Show All
+            </button>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Plate Map | All Rights Reserved</p>
+        <p>Developed by Tasnim Ahmed</p>
+    </footer>
+    <script src="meal.js"></script>
+</body>
+</html>
